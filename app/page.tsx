@@ -5,6 +5,7 @@ import InstitutionalEngagementSection from "@/app/components/InstitutionalEngage
 import OfficeSection from "@/app/components/OfficeSection";
 import InternshipsSection from "@/app/components/MentorshipSection";
 import GallerySection from "@/app/components/GallerySection";
+import VideosSection from "@/app/components/VideosSection";
 import ContactFooterSection from "@/app/components/ContactFooterSection";
 
 
@@ -19,6 +20,7 @@ export default function Home() {
         <OfficeSection/>
         <InternshipsSection/>
         <GallerySection/>
+        <VideosSection/>
         <ContactFooterSection/>
       {/* Add more sections here */}
     </main>
